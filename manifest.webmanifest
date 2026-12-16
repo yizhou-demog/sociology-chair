@@ -1,0 +1,16 @@
+{
+  "name": "这个社会学系，交给你了",
+  "short_name": "社会学系",
+  "lang": "zh-CN",
+  "description": "接任东岭大学社会学系主任，安排师资、课务、科研和田野调查，决定学系未来二十五年的走向。",
+  "id": "./",
+  "scope": "./",
+  "start_url": "./",
+  "display": "standalone",
+  "theme_color": "#18254a",
+  "background_color": "#111e36",
+  "icons": [
+    {"src": "./icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any"},
+    {"src": "./icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}
